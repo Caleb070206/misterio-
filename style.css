@@ -1,0 +1,81 @@
+/* Importamos una fuente más moderna de Google */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    background-color: #050505; /* Fondo casi negro */
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif; /* Fuente tipo gamer/futurista */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background: rgba(20, 20, 20, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #00f2ff;
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.2);
+    max-width: 400px;
+    width: 90%;
+}
+
+.title {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    color: #00f2ff;
+    margin-bottom: 30px;
+}
+
+.age-container {
+    font-size: 8rem; /* El 2? ahora es gigante */
+    font-weight: bold;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.number { color: #fff; }
+.secret { 
+    color: #ff0055; 
+    text-shadow: 0 0 20px #ff0055;
+    animation: pulse-red 1.5s infinite;
+}
+
+@keyframes pulse-red {
+    0% { transform: scale(1); text-shadow: 0 0 10px #ff0055; }
+    50% { transform: scale(1.1); text-shadow: 0 0 30px #ff0055; }
+    100% { transform: scale(1); text-shadow: 0 0 10px #ff0055; }
+}
+
+.hidden { display: none; }
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #00f2ff;
+    margin-top: 20px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+#reveal-btn {
+    background: #00f2ff;
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #00f2ff;
+    font-family: 'Orbitron', sans-serif;
+    transition: 0.3s;
+}
+
+#reveal-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #00f2ff;
+}

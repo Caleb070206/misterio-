@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Secreta 2?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">TOP SECRET PROJECT</h1>
+        
+        <div class="age-container" id="mystery-age">
+            <span class="number">2</span><span class="secret">?</span>
+        </div>
+
+        <p class="hint">¿Cuántos cumplo? Toca el número para una pista...</p>
+
+        <div id="details" class="hidden">
+            <div class="card">
+                <h2>¡ESTÁS INVITADO!</h2>
+                <hr>
+                <p><strong>Día:</strong> Sábado, 07 de Febrero</p>
+                <p><strong>Hora:</strong> 16:00</p>
+                <p><strong>Lugar:</strong> Mi Casa</p>
+                <p><strong>Misión:</strong> No preguntar por el segundo dígito.</p>
+            </div>
+        </div>
+        
+        <button id="reveal-btn">DESBLOQUEAR DETALLES</button>
+    </div>
+
+    <audio id="bday-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
